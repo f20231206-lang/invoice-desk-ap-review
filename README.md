@@ -1,5 +1,7 @@
 # Invoice Desk
 
+**Scan the demo inbox:** select Scan 6 new invoices on Overview. The app reads six synthetic supplier email attachments, saves the outcomes and flags the changed duplicate. Open Inbox to inspect the messages, results and exception queue. Check for new mail again: no repeat runs. Simulate 3 arrivals to test the next scan. This is a simulated mailbox, not a Gmail connection.
+
 **Start with Run six-invoice demo** on Overview. See why two bills with the same reference differ by $100. Select **Excess charge**, expand the amount simulator and compare **5% over** with **One cent over limit**. Demo outcomes and notes are temporary. In the regular Exceptions view, follow-up notes persist in this browser and never change a decision.
 
 [Open the live review desk](https://f20231206-lang.github.io/invoice-desk-ap-review/) · [Download practice invoices](https://f20231206-lang.github.io/invoice-desk-ap-review/practice.zip)
