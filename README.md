@@ -1,5 +1,7 @@
 # Invoice Desk
 
+**Start with Run six-invoice demo** on Overview. See why two bills with the same reference differ by $100. Select **Excess charge**, expand the amount simulator and compare **5% over** with **One cent over limit**. Demo outcomes and notes are temporary. In the regular Exceptions view, follow-up notes persist in this browser and never change a decision.
+
 [Open the live review desk](https://f20231206-lang.github.io/invoice-desk-ap-review/) · [Download practice invoices](https://f20231206-lang.github.io/invoice-desk-ap-review/practice.zip)
 
 Choose **Review invoice** to run a prepared example or read a PDF, PNG, JPEG, BMP or WebP. In **Batch review** try the five-row CSV, several invoices, or an EML file with attachments. Confirm the extracted fields against each document. Click any result for evidence and next steps.
