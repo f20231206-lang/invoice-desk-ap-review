@@ -1,5 +1,7 @@
 # Invoice Desk
 
+Start with **60-second tour** on Overview. Try **Review invoice → Line mismatch** to see why an exact subtotal can conceal different quantities and prices. The four sample purchase orders have fixed receipt lines. Use **Why this status?** and **Draft a supplier email** to investigate and prepare a correction request. Nothing is sent automatically. Under **Data**, preview rule changes or run the independent 18-PDF practice benchmark. Use only demo payee IDs and synthetic data.
+
 ## Current reviewer workflow
 
 Use a fresh browser profile and **Scan 6 new invoices** for a repeatable demo. Review history → select a bill → add a note or choose Approve, Reject or Send back with a reason. Open Audit timeline to compare automatic checks with the human decision. Decisions are recorded only, never payment instructions or sent emails. Approval is blocked for invalid, held, unmatched or over-limit invoices. Reject or send back releases their PO allocation; a corrected reference can be submitted again. The original audit stays visible. Use Data for supplier terms, PO maintenance and JSON backup/restore. Export history and exception CSVs from their filtered lists.
