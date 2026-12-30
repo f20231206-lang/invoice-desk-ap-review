@@ -1,8 +1,16 @@
 # Invoice Desk
 
+## Current reviewer workflow
+
+Use a fresh browser profile and **Scan 6 new invoices** for a repeatable demo. Review history → select a bill → add a note or choose Approve, Reject or Send back with a reason. Open Audit timeline to compare automatic checks with the human decision. Decisions are recorded only, never payment instructions or sent emails. Approval is blocked for invalid, held, unmatched or over-limit invoices. Reject or send back releases their PO allocation; a corrected reference can be submitted again. The original audit stays visible. Use Data for supplier terms, PO maintenance and JSON backup/restore. Export history and exception CSVs from their filtered lists.
+
+PO totals include Ready, Needs review and reviewer-approved invoices against a matched order. Holds, rejections, returns and duplicates do not consume capacity. Settlement simulations are separate. A $10,000 order allows combined billing through $10,200, not $10,500. INV-001 and INV1 are treated alike per supplier. An alternate number with the same date and amount or a bill over 90 days old needs review unless a stronger rule applies. Payment terms default to Net 30 (UTC), customizable per supplier, invoice or CSV terms column.
+
+**Important for rehearsal:** the printed May 2026 practice invoices are now aged. Expect Needs review on a formerly clean older document. The original practice-pack answers predate cumulative controls. Prior runs can now cause holds even with a fresh invoice number. Use the isolated six-invoice demo for a repeatable comparison without consuming balances. Older saved outcomes are retained, not retroactively recomputed. The public demo uses browser storage and is not an authenticated financial system.
+
 **Scan the demo inbox:** select Scan 6 new invoices on Overview. The app reads six synthetic supplier email attachments, saves the outcomes and flags the changed duplicate. Open Inbox to inspect the messages, results and exception queue. Check for new mail again: no repeat runs. Simulate 3 arrivals to test the next scan. This is a simulated mailbox, not a Gmail connection.
 
-**Start with Run six-invoice demo** on Overview. See why two bills with the same reference differ by $100. Select **Excess charge**, expand the amount simulator and compare **5% over** with **One cent over limit**. Demo outcomes and notes are temporary. In the regular Exceptions view, follow-up notes persist in this browser and never change a decision.
+**Start with Run six-invoice demo** on Overview. See why two bills with the same reference differ by $100. Select **Excess charge**, expand the amount simulator and compare **Upper tolerance** with **One cent over limit**. Demo outcomes and notes are temporary. In the regular Exceptions view, follow-up notes persist in this browser and never change a decision.
 
 [Open the live review desk](https://f20231206-lang.github.io/invoice-desk-ap-review/) · [Download practice invoices](https://f20231206-lang.github.io/invoice-desk-ap-review/practice.zip)
 
